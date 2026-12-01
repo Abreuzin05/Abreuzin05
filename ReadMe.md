@@ -79,7 +79,7 @@ My background in customer support has also taught me how to maintain strong perf
 
 <p align="center">
   <a href="https://git.io/streak-stats">
-    <img src="https://github-readme-streak-stats.herokuapp.com?user=manuelazotavio&hide_border=true" alt="GitHub Streak">
+    <img src="https://github-readme-streak-stats.herokuapp.com?user=Abreuzin05&hide_border=true" alt="Sequência de contribuições no GitHub">
   </a>
 </p>
 
