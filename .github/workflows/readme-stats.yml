@@ -15,12 +15,14 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Gerar card de estatísticas
-        uses: readme-tools/github-readme-stats-action@v1
+        uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=Abreuzin05&show_icons=true&theme=default
+          options: "username=Abreuzin05&show_icons=true&theme=default"
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
+          core_version: "2.3.1"
+          fail_on_error: "true"
 
       - name: Gerar card de linguagens
         uses: readme-tools/github-readme-stats-action@v1
