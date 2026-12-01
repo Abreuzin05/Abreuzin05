@@ -73,8 +73,8 @@ My background in customer support has also taught me how to maintain strong perf
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=manuelazotavio&show_icons=true&hide_border=true" alt="GitHub stats">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manuelazotavio&layout=compact&hide_border=true" alt="Top languages">
+  <img width="390" src="./profile/stats.svg" alt="Estatísticas do GitHub de Abreuzin05">
+  <img width="285" src="./profile/top-langs.svg" alt="Linguagens mais usadas por Abreuzin05">
 </p>
 
 <p align="center">
