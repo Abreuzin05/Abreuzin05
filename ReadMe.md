@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="www.linkedin.com/in/joão-de-abreu-7b730124b"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="[www.linkedin.com/in/joão-de-abreu-7b730124b](https://www.linkedin.com/in/joão-de-abreu-7b730124b/)"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:joaovitorschmittdeabreu@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://wa.me/5548988450594"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
 </p>
@@ -64,7 +64,7 @@ My background in customer support has also taught me how to maintain strong perf
 
 ## 📜 Certifications
 
-- **Google (Foreducation EdTech):** Dashboard e APIs Google
+- **Google (Foreducation EdTech):** Dashboard and APIs Google
 - **Cisco Networking Academy:** Basic Networking Concepts 
 - **Cisco Networking Academy:** Cisco Packet Tracer
 - **AWS Academy:** Generative AI Foundations, Cloud Foundations and Cloud Architecting
